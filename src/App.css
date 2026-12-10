@@ -99,3 +99,12 @@ input::placeholder {
   height: 50px;
   cursor: pointer;
 }
+.board {
+  width: 386px;
+}
+
+.board .message {
+  width: 100%;
+  font-size: 24px;
+  font-weight: bold;
+}
